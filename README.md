@@ -13,7 +13,7 @@ of the Protestant confessions.
 
 ## Live Edition
 
-[Read the website](https://YOUR-USERNAME.github.io/bossuet-rule-of-faith-and-grace/)
+[Read the website](https://jcalepos146.github.io/Bossuet-Rule-of-Faith-and-Grace/)
 
 Replace `YOUR-USERNAME` with the GitHub account hosting the repository.
 
